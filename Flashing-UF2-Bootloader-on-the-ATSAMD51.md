@@ -1,4 +1,6 @@
 # Flashing UF2 Bootloader on the ATSAMD51
+The following procedure needs to be performed only once (barring any bricking / updating the bootloader) on a newly assembled mainboard with an
+unprogrammed MCU - In our case, the ATSAMD51J19A
 ### What you need
 * An ATSAMD51 board (such as the PyCubed-Mini mainboard)
 * A Windows PC with atleast 2 free USB ports
