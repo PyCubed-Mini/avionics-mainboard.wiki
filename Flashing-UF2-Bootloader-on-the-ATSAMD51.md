@@ -31,5 +31,7 @@ is fairly straightforward. The default settings work fine for me.
 
 [[https://i.imgur.com/OQJUxIX.png|width=400px]]
 
+* Your computer is now ready for flashing the bootloader
+
 ### Step 2: Wiring the JLink
 * 
